@@ -1,0 +1,6 @@
+{
+  "name": "Disuruh Emak ke Warung: Bilangan Bulat",
+  "description": "Permainan edukasi interaktif bertema kampung Indonesia untuk belajar garis bilangan dan operasi bilangan bulat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
